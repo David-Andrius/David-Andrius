@@ -1,6 +1,6 @@
 # 💫 About Me:
 
-**`Desenvolvedor FullStack Junior`**
+**`👨🏻‍💻 Junior Full-Stack Developer`**
 
 Me chamo David Andrius Souza Carneiro, tenho 31 anos e sou natural de Fortaleza, no estado do Ceará. Com bagagem na área de infraestrutura e suporte de T.I, decidi mergulhar de vez no mundo do desenvolvimento e atualmente estou cursando Análise e Desenvolvimento de Sistemas na [UNIFOR](https://www.unifor.br).
 
