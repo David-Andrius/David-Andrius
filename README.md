@@ -39,7 +39,7 @@ Me chamo David Andrius Souza Carneiro, tenho 31 anos e sou natural de Fortaleza,
 
 
 # 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=David-Andrius&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://github-readme-stats.shion.dev/api?username=David-Andrius&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/><img data-importer="image" align="right" height="200" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHlzaWFvdWw5eHZxdW9tbXZlMDUyb2pvd3FndGk1dXpwajZnY2g0aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bGgsc5mWoryfgKBx1u/giphy.gif"  />
 ![](https://streak-stats.demolab.com/?user=David-Andrius&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=David-Andrius&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
