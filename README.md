@@ -47,7 +47,3 @@ Me chamo David Andrius Souza Carneiro, tenho 31 anos e sou natural de Fortaleza,
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-
-
-<img data-importer="image" align="center" height="200" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHlzaWFvdWw5eHZxdW9tbXZlMDUyb2pvd3FndGk1dXpwajZnY2g0aiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/bGgsc5mWoryfgKBx1u/giphy.gif"  />
