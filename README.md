@@ -6,9 +6,14 @@ Me chamo David Andrius Souza Carneiro, tenho 31 anos e sou natural de Fortaleza,
 
 
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/david-andrius) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:davidandrius@gmail.com) 
+  <a href="mailto:davidandrius@gmail.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
+  </a>
+  <a href="https://www.linkedin.com/in/david-andrius/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
+  </a>
+</div>
 
-<br/>
 <br/>
 
 
@@ -34,8 +39,6 @@ Me chamo David Andrius Souza Carneiro, tenho 31 anos e sou natural de Fortaleza,
 
 <br/>
 <br/>
-<br/>
-<br/>
 
 
 # 📊 GitHub Stats:
@@ -43,7 +46,6 @@ Me chamo David Andrius Souza Carneiro, tenho 31 anos e sou natural de Fortaleza,
 ![](https://streak-stats.demolab.com/?user=David-Andrius&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=David-Andrius&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-<br/>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
